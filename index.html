@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Jesis Upadhayaya</title>
+
+<meta content="Jesis Upadhayaya, computer engineer in Nepal studying neuroscience-inspired AI and computer vision." name="description"/>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a1d);--ink:light-dark(#14211f,#eaf0ee);--soft:light-dark(#50605d,#a9b8b4);--line:light-dark(#d5dcda,#2d3d40);--deep:#123c46;--dot:#eef5ee;--link:light-dark(#0c5a6b,#8fd0dc);--hot:light-dark(#c63d1c,#ff8a68)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+nav,main,footer>div{max-width:868px;margin:auto;padding-inline:max(24px,2vw)}
+nav{display:flex;flex-wrap:wrap;gap:0 20px;padding-block:8px}
+nav a{color:var(--ink);text-decoration:none;padding:9px 0}nav a:hover{text-decoration:underline}nav a:first-child{font-weight:700;margin-right:auto}
+h1{font-size:clamp(32px,5vw,42px);line-height:1.08;margin:0 0 6px;letter-spacing:-.02em}
+h2{font-size:23px;line-height:1.2;margin:0 0 20px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;line-height:1.4;margin:0 0 3px}
+p{margin:0 0 9px}ul{margin:4px 0 6px;padding-left:20px}li{margin-bottom:3px}
+.soft{color:var(--soft)}.sm{font-size:14.5px}
+section{padding-block:26px 14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:36px;align-items:start;padding-block:30px 20px}
+.links{display:flex;flex-wrap:wrap;gap:0 18px}.links a,.links span{padding:8px 0;font-weight:500}
+figure{margin:0}canvas{display:block;width:100%;aspect-ratio:.86;background:var(--deep);border-radius:6px}
+#me{position:relative}#me img{display:block;width:100%;aspect-ratio:.86;object-fit:cover;border-radius:6px}#me img+canvas{display:none}
+dl{display:grid;grid-template-columns:84px minmax(0,1fr);gap:7px 16px;margin:0}dt{color:var(--soft)}dd{margin:0}
+.item{margin-bottom:24px}.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px}.head>span{color:var(--soft);font-size:14.5px}
+.pub{padding-left:15px;border-left:2px solid var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.btns a,.btns span{border:1px solid currentColor;border-radius:4px;padding:5px 13px;font-size:14.5px;font-weight:500;color:var(--ink);text-decoration:none}.btns a:hover{background:var(--ink);color:var(--bg)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 10px;font-size:13px;font-weight:600;margin-right:8px;color:var(--ink)}
+.time{list-style:none;padding-left:26px;position:relative;margin:0}.time::before{content:"";position:absolute;left:5px;top:9px;bottom:8px;width:1px;background:var(--line)}
+.time>li{position:relative;margin-bottom:26px}.time>li::before{content:"";position:absolute;left:-26px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;max-width:640px}
+.shots button{all:unset;cursor:zoom-in;display:block;width:100%}.shots button:focus-visible{outline:3px solid var(--hot)}
+.shots img{display:block;width:100%;aspect-ratio:1.35;object-fit:cover;border-radius:6px}
+.shots:empty{display:none}
+#view{border:0;padding:0;background:none;max-width:94vw;max-height:94vh}#view img{background:#fff;display:block;max-width:94vw;max-height:88vh;border-radius:6px}#view::backdrop{background:#000c}
+.cert{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 18px;padding:11px 0;border-bottom:1px solid var(--line)}.cert>.what{flex:1 1 260px}.cert p{margin:0}.cert .btns{margin:0;align-items:center}
+.btns button{font:500 14.5px/1.6 "Schibsted Grotesk",system-ui,sans-serif;border:1px solid currentColor;border-radius:4px;padding:5px 13px;background:none;color:var(--ink);cursor:pointer}.btns button:hover{background:var(--ink);color:var(--bg)}
+footer{border-top:1px solid var(--line);margin-top:26px}footer>div{padding-block:20px 34px;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}footer p{margin:0}
+@media(max-width:620px){nav,main,footer>div{padding-inline:16px}.hero{grid-template-columns:minmax(0,1fr) 116px;gap:18px}h1{font-size:29px}nav a:first-child{width:100%}dl{grid-template-columns:72px minmax(0,1fr);gap:7px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script>function miss(i){i.closest('figure').remove()}</script>
+</head>
+<body>
+
+<nav aria-label="Main">
+<a href="#top">Jesis Upadhayaya</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#activities">Activities</a><a href="#certificates">Certificates</a>
+</nav>
+<main>
+<section class="hero" id="top">
+<div>
+<h1>Jesis Upadhayaya</h1>
+<p class="soft">Computer Vision · Neuroscience-Inspired AI · Lalitpur, Nepal</p>
+
+<p>I work on computer vision and NeuroAI, using neural networks and brain recordings to model how the brain sees motion, so that we can understand human vision and design better training for it. I am fascinated by the use of computer vision in medical science and brain research.</p>
+<p class="sm"><b>Interests:</b> Computer Vision · Medical AI · Fundamental AI Research · NeuroAI</p>
+<div class="links"><a href="mailto:jesis.078bct017@gmail.com">Email</a><a href="assets/cv.pdf" rel="noopener" target="_blank">CV</a><a href="https://github.com/JesisCoder">GitHub</a><a href="https://www.linkedin.com/in/jesis-upadhyay-bba008234/">LinkedIn</a></div>
+</div>
+<div id="me"><img alt="Jesis Upadhayaya" onerror="this.remove()" src="assets/portrait.jpg"/><canvas aria-label="Dots streaming outwards from a centre point, the motion you see when walking forward" id="flow" role="img"></canvas></div>
+</section>
+<section id="news">
+<h2>News</h2>
+<dl>
+<dt>Dec 2026</dt><dd>Completed the <a href="#virtual-patient">Virtual Patient</a> research project. In 30 simulated patients, training on moving dots and on optic flow worked about equally well.</dd>
+<dt>Dec 2026</dt><dd>Completed the project “<a href="https://github.com/JesisCoder/motion-video-test">Testing AI-Generated Videos for Vision Training Using Brain Recordings</a>”.</dd>
+<dt>Dec 2026</dt><dd>Completed the <a href="https://courses.opencv.org/certificates/ca8a2d861de64161a505cf7816ca889c">PyTorch Bootcamp</a> from OpenCV University with 100%.</dd>
+<dt>Nov 2026</dt><dd>Completed Computer Engineering at Thapathali Campus.</dd>
+<dt>2025</dt><dd><a href="https://nepjol.info/index.php/injet/article/view/87012">Air quality</a> and <a href="https://nepjol.info/index.php/JACEM/article/view/84527">plastic waste detection</a> papers published.</dd>
+</dl>
+</section>
+<section id="publications">
+<h2>Publications</h2>
+<article class="item pub"><div class="head"><h3>Spatiotemporal PM2.5 Estimation in Kathmandu Using Deep Learning with OpenMeteo and NASA MERRA-2 Data: Performance Benchmarking Against Machine Learning Model</h3><span></span></div><p class="soft sm">Kshitiz Raj Paudyal, Rajad Shakya, <b>Jesis Upadhayaya</b></p><p class="sm"><b>International Journal on Engineering Technology, 3(1), 36–45 · 2025</b></p><ul><li><b>What it does:</b> estimates Kathmandu’s hourly and daily PM2.5 from Open-Meteo weather and NASA MERRA-2 data, checked against 2017–2021 readings from two US diplomatic monitors.</li><li><b>Hourly result:</b> the deep neural network did best, with R² 0.87 (RMSE 18.2 µg/m³) against 0.80 (22.8) for XGBoost.</li><li><b>Daily result:</b> XGBoost was slightly ahead, with R² 0.78 (RMSE 12.8 µg/m³) against 0.76 (13.3) for the network.</li><li><b>My part:</b> the neural network model.</li></ul><div class="btns"><a href="https://nepjol.info/index.php/injet/article/view/87012">Paper</a><a href="https://doi.org/10.3126/injet.v3i1.87012">DOI</a><a href="https://www.researchgate.net/publication/399044908_Spatiotemporal_PM25_Estimation_in_Kathmandu_Using_Deep_Learning_with_OpenMeteo_and_NASA_MERRA-2_Data_Performance_Benchmarking_Against_Machine_Learning_Model">ResearchGate</a></div></article>
+<article class="item pub"><div class="head"><h3>Municipal Plastic Detection and Classification in Real Time using YOLOv9 and Custom CNN</h3><span></span></div><p class="soft sm">Prajwal Chaudhary, Kamal Shrestha, Pabin Khanal, <b>Jesis Upadhayaya</b>, Anup Shrestha</p><p class="sm"><b>Journal of Advanced College of Engineering and Management, 11(1), 61–75 · 2025</b></p><ul><li><b>What it does:</b> a two-stage camera system. YOLOv9 finds plastic items, then a custom CNN with 192K parameters sorts them into PET, PP, HDPE or PS.</li><li><b>Detector result:</b> 90.9% mAP@50–95, 95.8% precision and 97.0% recall.</li><li><b>Classifier result:</b> 98.4% F1 on a test set of 11,488 augmented images, across the four plastic types.</li><li><b>My part:</b> built the custom CNN.</li></ul><div class="btns"><a href="https://nepjol.info/index.php/JACEM/article/view/84527">Paper</a><a href="https://doi.org/10.3126/jacem.v11i1.84527">DOI</a></div></article>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<article class="item"><div class="head"><h3>Full-Stack Developer | Local Freelancing</h3><span>Nov 2026 – Present</span></div><ul><li>Build websites for local businesses, including <a href="https://antiquecoffee.com.np/">Antique Coffee</a>, Divyam Lights and Himalaya Nature.</li><li>Make AI-based websites, such as sites with AI chatbots.</li><li><b>Antique Coffee:</b> e-commerce site for coffee beans and other items, built with a team and sold to the owner. I built the product pages and the database.</li></ul></article>
+<article class="item"><div class="head"><h3>Secretary (elected) | Free Students’ Union, Thapathali Campus</h3><span>From Apr 2025</span></div><ul><li>Led 50 cross-departmental programs in the campus technical festival, Yathartha-2082.</li><li>Handled official letters and meeting records, and followed up on committee decisions.</li></ul></article>
+<article class="item"><div class="head"><h3>Student Researcher | Major and Minor Projects, Thapathali Campus</h3><span>2025 – 2026</span></div><ul><li><b>Major project:</b> coordinated a team building an automated marking system for algebra, and worked on dataset preprocessing, Mathpix and OCR integration. Selected as one of the best final-year projects and presented at the 4th Thapathali Graduate Conference.</li><li><b>Minor project:</b> worked in a team on real-time plastic waste detection and co-authored the published paper.</li></ul></article>
+</section>
+<section id="education">
+<h2>Education</h2>
+<article class="item"><div class="head"><h3>Institute of Engineering, Thapathali Campus</h3><span>2022 – 2026</span></div><p>Bachelor in Computer Engineering · Completed, certificate pending · Merit-based full scholarship · Kathmandu, Nepal</p></article>
+<article class="item"><div class="head"><h3>Nepal Mega College</h3><span>2020 – 2022</span></div><p>Higher Secondary (+2) · GPA 3.57 · Kathmandu, Nepal</p></article>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<article class="item"><div class="head"><h3>Testing AI-Generated Videos for Vision Training Using Brain Recordings</h3><span>2026</span></div><ul><li><b>Question:</b> do training videos designed for a late layer of a motion-vision network separate brain responses more than early-layer videos?</li><li><b>Method:</b> I trained a 3D CNN on public recordings of 2,244 units from macaque motion areas (mean squared correlation 0.324 on 40 unseen clips). It then scored 30 new video pairs per layer under a plan fixed in advance.</li><li><b>Result:</b> the main method showed no clear difference (early 0.240, late 0.266, p = 0.19). When whole layers were targeted instead, early-layer pairs scored higher (0.443 against 0.237, corrected p = 0.00004). So the answer depends on how the videos are designed.</li><li><b>Limit:</b> these are predictions, not new recordings.</li></ul><p class="soft sm">PyTorch · 3D CNN · DorsalNet</p><div class="btns"><a href="https://github.com/JesisCoder/motion-video-test">Code</a><a href="https://github.com/JesisCoder/motion-video-test#main-finding">Results and figures</a></div></article>
+<article class="item"><div class="head"><h3>Virtual Patient: How Training Restores Motion Vision After Brain Damage</h3><span>2026</span></div><ul id="virtual-patient"><li><b>Question:</b> after brain damage, which training carries over better to motion tasks it never practised, moving dots or optic flow?</li><li><b>Method:</b> I damaged the V1-like stage of a motion-vision network on one side, then retrained it both ways in 30 simulated patients.</li><li><b>Result:</b> both trainings carried over. Accuracy on the unpractised tasks was 69.8% without training, 78.6% after dots and 77.7% after optic flow. The two were practically equal, because the 0.85-point gap is below the 2.15-point limit set before the final run.</li><li><b>Limit:</b> it is a computer model, with no patient data.</li></ul><p class="soft sm">PyTorch · DorsalNet</p><div class="btns"><a href="https://github.com/JesisCoder/virtual-patient">Code</a><a href="https://github.com/JesisCoder/virtual-patient#the-finding">Results and figures</a></div></article>
+<article class="item"><div class="head"><h3>Automated Marking System for Algebraic Math Solutions</h3><span>2025 – 2026</span></div><ul><li><b>What it does:</b> reads handwritten algebra with Mathpix OCR, checks every step with symbolic reasoning, then gives partial marks and feedback.</li><li><b>Model:</b> the team fine-tuned DeepSeekMath-7B with LoRA on 2,797 question and rubric pairs to write the marking rubrics.</li><li><b>My part:</b> team coordination, dataset preprocessing, and Mathpix and OCR integration.</li><li><b>Result:</b> a working web app that flags wrong steps in simplification, equations and logarithms. Rubrics for new questions still need work.</li><li><b>Status:</b> selected as one of the best final-year projects and presented at the 4th Thapathali Graduate Conference, 5 June 2026.</li></ul><p class="soft sm">Python · SymPy · DeepSeekMath-7B · Mathpix OCR · Flask · React</p><div class="btns"><a href="https://github.com/JesisCoder/AI-Math-Grader">Code</a><a href="https://github.com/JesisCoder/AI-Math-Grader/blob/HEAD/Project%20Report.pdf">Report</a></div></article>
+</section>
+<section id="activities">
+<h2>Activities and leadership</h2>
+<ul class="time">
+<li><div class="head"><h3><a href="https://www.facebook.com/share/19zrY2UmmP/">Yathartha-2082</a>, Campus Technical Festival</h3><span>Jan 2026 – Feb 2026</span></div><p class="soft sm"><span class="tag">Sub-coordinator</span>Thapathali Campus</p><p>Led 50 cross-departmental programs. Planned schedules and communication across departments.</p><div class="shots"><figure data-p="Photo: Speaking at the podium"><button aria-label="Enlarge photo: Speaking at the podium" type="button"><img alt="Speaking at the podium" onerror="miss(this)" src="assets/images/yathartha-stage.jpg"/></button></figure><figure data-p="Photo: With the festival team on campus"><button aria-label="Enlarge photo: With the festival team on campus" type="button"><img alt="With the festival team on campus" onerror="miss(this)" src="assets/images/yathartha-team.jpg"/></button></figure><figure data-p="Photo: With the Yathartha team in the city"><button aria-label="Enlarge photo: With the Yathartha team in the city" type="button"><img alt="With the Yathartha team in the city" onerror="miss(this)" src="assets/images/yathartha-group.jpg"/></button></figure></div></li>
+<li><div class="head"><h3>Prayash, A Campaign of Hope</h3><span>Jul 2025</span></div><p class="soft sm"><span class="tag">Founder</span>Kathmandu</p><p>Started a student campaign for engagement and awareness. Led a team that opened an extra book library in the college.</p><div class="shots"><figure data-p="Photo: Handing over a book at the college library"><button aria-label="Enlarge photo: Handing over a book at the college library" type="button"><img alt="Handing over a book at the college library" onerror="miss(this)" src="assets/images/prayash-library.jpg"/></button></figure><figure data-p="Photo: Students at the book table on campus"><button aria-label="Enlarge photo: Students at the book table on campus" type="button"><img alt="Students at the book table on campus" onerror="miss(this)" src="assets/images/prayash-books.jpg"/></button></figure></div></li>
+<li><div class="head"><h3>Thapathali Sahityik Manch</h3><span>May 2023 – May 2025</span></div><p class="soft sm"><span class="tag">Treasurer</span><span class="tag">Facilitator</span>Thapathali Campus</p><p>Hosted poetry sessions, discussions and performances.</p><div class="shots"><figure data-p="Photo: hosting a poetry session"><button aria-label="Enlarge photo: hosting a poetry session" type="button"><img alt="hosting a poetry session" onerror="miss(this)" src="assets/images/sahityik-hosting.jpg"/></button></figure><figure data-p="Photo: group photo"><button aria-label="Enlarge photo: group photo" type="button"><img alt="group photo" onerror="miss(this)" src="assets/images/sahityik-group.jpg"/></button></figure></div></li>
+<li><div class="head"><h3>ECAST (Electronics and Computer Community Amidst Students)</h3><span>Feb 2023 – Sep 2024</span></div><p class="soft sm"><span class="tag">Event Manager</span><span class="tag">Web Developer</span>Thapathali Campus</p><p>Managed events, then worked on the club’s website with the technical team.</p><div class="shots"><figure data-p="Photo: an event you managed"><button aria-label="Enlarge photo: an event you managed" type="button"><img alt="an event you managed" onerror="miss(this)" src="assets/images/ecast-event.jpg"/></button></figure></div></li>
+</ul>
+</section>
+<section id="certificates">
+<h2>Certificates and training</h2>
+<div class="cert"><div class="what"><h3>PyTorch Bootcamp, 100%</h3><p class="soft sm">OpenCV University</p></div><div class="btns"><small class="soft sm">Dec 2026</small><a href="https://courses.opencv.org/certificates/ca8a2d861de64161a505cf7816ca889c">View certificate</a></div></div>
+<div class="cert"><div class="what"><h3>Certificate of Appreciation, Final-Year Project</h3><p class="soft sm">4th Thapathali Graduate Conference, one of the best final-year projects</p></div><div class="btns"><small class="soft sm">Jun 2026</small><button data-alt="Certificate of Appreciation from the 4th Thapathali Graduate Conference" data-full="assets/images/cert-graduate-conference.jpg" type="button">View certificate</button></div></div>
+<div class="cert"><div class="what"><h3>Certificate of Appreciation, Yathartha-2082</h3><p class="soft sm">Campus technical festival, as a leader and Secretary of the Free Students’ Union</p></div><div class="btns"><small class="soft sm">2026</small></div></div>
+<div class="cert"><div class="what"><h3>Certificate of Appreciation, InJET Author</h3><p class="soft sm">International Journal on Engineering Technology, Kantipur Engineering College</p></div><div class="btns"><small class="soft sm">Dec 2025</small><button data-alt="InJET Certificate of Appreciation for the authors of the PM2.5 paper" data-full="assets/images/cert-injet.jpg" type="button">View certificate</button></div></div>
+<div class="cert"><div class="what"><h3>Certificate of Election, Secretary</h3><p class="soft sm">Free Students’ Union Election Commission, Thapathali Campus</p></div><div class="btns"><small class="soft sm">May 2025</small><button data-alt="Certificate of Election as Secretary, in Nepali" data-full="assets/images/cert-secretary.jpg" type="button">View certificate</button></div></div>
+<div class="cert"><div class="what"><h3>Certificate of Appreciation, Yathartha-2080</h3><p class="soft sm">National-level engineering techfest, as an ECAST member</p></div><div class="btns"><small class="soft sm">Jan 2024</small><button data-alt="Yathartha 2080 Certificate of Appreciation" data-full="assets/images/cert-yathartha-2080.jpg" type="button">View certificate</button></div></div>
+<div class="cert"><div class="what"><h3>Public Speaking Workshop</h3><p class="soft sm">Smart Club with Youth Initiative</p></div><div class="btns"><small class="soft sm">Jan 2023</small><button data-alt="Public Speaking Workshop certificate from Smart Club" data-full="assets/images/cert-public-speaking.jpg" type="button">View certificate</button></div></div>
+</section>
+</main>
+<footer><div><p>Best way to reach me: <a href="mailto:jesis.078bct017@gmail.com">jesis.078bct017@gmail.com</a></p><p class="soft">Nepali, English, Hindi</p></div></footer>
+<dialog aria-label="Photo" id="view"><img alt=""/></dialog>
+<script>
+{
+  const c=document.getElementById('flow'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let w=0,h=0,on=true;
+  const dots=Array.from({length:230},()=>({a:Math.random()*6.283,r:Math.sqrt(Math.random())}));
+  function draw(){
+    x.clearRect(0,0,w,h);
+    const cx=w/2,cy=h/2,R=Math.hypot(cx,cy);
+    for(const d of dots){
+      const px=cx+Math.cos(d.a)*d.r*R,py=cy+Math.sin(d.a)*d.r*R,t=d.r*20+3;
+      x.globalAlpha=px>cx?.13:.35+.65*d.r;
+      x.strokeStyle='#eef5ee';x.lineCap='round';x.lineWidth=1.5+d.r*3;
+      x.beginPath();x.moveTo(px,py);x.lineTo(px-Math.cos(d.a)*t,py-Math.sin(d.a)*t);x.stroke();
+    }
+    x.globalAlpha=1;x.fillStyle='#ff7650';x.beginPath();x.arc(cx,cy,6,0,7);x.fill();
+  }
+  function step(){
+    if(on){for(const d of dots){d.r+=.0012+d.r*.006;if(d.r>1){d.r=.03+Math.random()*.2;d.a=Math.random()*6.283}}draw()}
+    requestAnimationFrame(step);
+  }
+  const ro=new ResizeObserver(()=>{const k=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*k;c.height=h*k;x.setTransform(k,0,0,k,0,0);draw()});
+  ro.observe(c);
+  const io=new IntersectionObserver(e=>{on=e[0].isIntersecting});io.observe(c);
+  if(!still)step();
+}
+</script>
+<script>
+{const d=document.getElementById('view');
+document.addEventListener('click',e=>{const b=e.target.closest('.shots button,[data-full]');if(b){const i=b.querySelector('img'),o=d.querySelector('img');o.src=i?i.src:b.dataset.full;o.alt=i?i.alt:b.dataset.alt;d.showModal()}});
+d.onclick=()=>d.close();}
+</script>
+</body>
+</html>
